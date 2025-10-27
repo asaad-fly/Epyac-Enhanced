@@ -97,7 +97,7 @@ const App = () => {
             <p className="text-xl text-gray-600 mb-8 max-w-3xl mx-auto leading-relaxed">
               The next evolution of Epyac AI — faster, smarter, and more capable than the original.
               Built on the foundation of Epyac to deliver enhanced reasoning, advanced tools mode,
-              and superior performance for developers and system administrators.
+              and superior performance for developers and system administrators. Made By Asaad And Sniper
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
